@@ -29,7 +29,7 @@ so the usage of attributes is like
 
 #### startApp() 
 
-- initialize datim and datetoday
+- initialize datim :: datetoday :: includefiles
 - readConfig
 
 ### private

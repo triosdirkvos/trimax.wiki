@@ -4,8 +4,21 @@ This class defines all attributes and methods that are necessary for the Control
 
 ## attributes
 
-description of attributes
+### public
+
+- $datim: 
+- $datetoday;
+
+### private
+
+---
 
 ## methods
+### public
 
-description of methods
+startApp() 
+
+- $this->datim = date("Y-m-d H:i");
+- $this->datetoday = date("Y-m-d");
+
+### private

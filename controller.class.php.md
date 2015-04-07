@@ -17,6 +17,7 @@ so the usage of attributes is like
 
 - datim
 - datetoday
+- config (array)
 
 ### private
 
@@ -28,5 +29,8 @@ so the usage of attributes is like
 #### startApp() 
 
 - initialize datim and datetoday
+- readConfig
 
 ### private
+
+- readConfig (read and convert to array config.yaml.php)

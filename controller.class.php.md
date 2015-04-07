@@ -6,8 +6,8 @@ This class defines all attributes and methods that are necessary for the Control
 
 ### public
 
-- $datim: 
-- $datetoday;
+- datim
+- datetoday
 
 ### private
 
@@ -16,9 +16,8 @@ This class defines all attributes and methods that are necessary for the Control
 ## methods
 ### public
 
-startApp() 
+#### startApp() 
 
-- $this->datim = date("Y-m-d H:i");
-- $this->datetoday = date("Y-m-d");
+- initialize datim and datetoday
 
 ### private

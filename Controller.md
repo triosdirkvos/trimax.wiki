@@ -11,3 +11,4 @@ All events and actions are collected in `index.php` at the highest level of the 
 All configuration for the three main parts of the application (Model, View, Controller) is defined in one configuration file: `config.yaml`.
 
 This configuration is loaded at the start of the application by the Controller. 
+

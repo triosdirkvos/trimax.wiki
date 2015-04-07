@@ -15,9 +15,10 @@ so the usage of attributes is like
 
 ### public
 
-- datim
-- datetoday
-- config (array)
+- datim ( ex 2015-04-07 16:03 )
+- datetoday ( ex 2015-04-07 )
+- includefiles (used for security when including files)
+- config (array with config settings)
 
 ### private
 

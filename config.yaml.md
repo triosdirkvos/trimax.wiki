@@ -12,3 +12,5 @@ YAML is very easy to use:
 
     include("trimax/lib/yamlspyc.php");
     $data = Spyc::YAMLLoad('config.yaml');
+
+The result is an array $config[key].

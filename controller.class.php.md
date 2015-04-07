@@ -33,4 +33,6 @@ so the usage of attributes is like
 
 ### private
 
-- readConfig (read and convert to array config.yaml.php)
+#### readConfig
+
+- read and convert to array config.yaml.php

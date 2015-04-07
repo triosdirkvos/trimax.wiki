@@ -27,7 +27,7 @@ so the usage of attributes is like
 ## methods
 ### public
 
-#### startApp() 
+#### startController() 
 
 - initialize datim :: datetoday :: includefiles
 - readConfig

@@ -5,7 +5,7 @@ This class defines all attributes and methods that are necessary for the Control
 This class is instantiated as
 
     $c=new controller();
-    $c->startApp();
+    $c->startController();
 
 so the usage of attributes is like
 

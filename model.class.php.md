@@ -26,6 +26,6 @@ This class is instantiated after the Controller as
 
 ### private
 
-#### readConfig
+#### function
 
-- read and convert to array config.yaml.php
+- explanation

@@ -10,12 +10,10 @@ All confidential config settings are kept in `config.php`, like connection data 
 
 After reading config.yml, an array with name $config is created with 4 main sections:
 
-- m: model configuration settings
-- v: view configuration settings
-- c: controller configuration settings
-- db: database connection like host, databasename, user, password
-
-
+- **m**: model configuration settings
+- **v**: view configuration settings
+- **c**: controller configuration settings
+- **db**: database connection like host, databasename, user, password
 
 ## YAML
 
@@ -26,4 +24,4 @@ YAML is very easy to use:
     include("trimax/lib/yamlspyc.php");
     $data = Spyc::YAMLLoad('config.yml');
 
-The result is an array like `$config[key]`.
+The result is an array like `$config[sectionkey][configitemkey]`.

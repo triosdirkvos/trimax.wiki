@@ -2,9 +2,20 @@
 
 All configuration settings for the three main parts (Model, View, Controller) are defined in one config file: `config.yml` located in map ./custom. 
 
-This file is encapsulated in a `PHP` script to avoid direct reading via http. Only when opened from within TRImax, the config settings can be read. If one tries to read directly, `unauthorized` will appear on screen.
+This file only contains non confidential config settings. 
 
-This config-file is saved in the map `custom` as it contains custom-settings for a specific website. 
+All confidential config settings are kept in `config.php`, like connection data for database access (user and password).
+
+## structure of $config
+
+After reading config.yml, an array with name $config is created with 4 main sections:
+
+- m: model configuration settings
+- v: view configuration settings
+- c: controller configuration settings
+- db: database connection like host, databasename, user, password
+
+
 
 ## YAML
 
@@ -13,6 +24,6 @@ This config-file is saved in the map `custom` as it contains custom-settings for
 YAML is very easy to use: 
 
     include("trimax/lib/yamlspyc.php");
-    $data = Spyc::YAMLLoad('config.yaml');
+    $data = Spyc::YAMLLoad('config.yml');
 
 The result is an array like `$config[key]`.

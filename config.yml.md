@@ -1,6 +1,6 @@
-# config.yaml.php
+# config.yml
 
-All configuration settings for the three main parts (Model, View, Controller) are defined in one config-file: `config.yaml.php`. 
+All configuration settings for the three main parts (Model, View, Controller) are defined in one config-file: `config.yml` located in map ./custom. 
 
 This file is encapsulated in a `PHP` script to avoid direct reading via http. Only when opened from within TRImax, the config settings can be read. If one tries to read directly, `unauthorized` will appear on screen.
 

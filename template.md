@@ -34,7 +34,10 @@ _example_
     
     ===
     
-    start of content in Markdown ...
+    start of content in Markdown {{% title %}}
+
+    {{% date %}}  
+    {{% content %}}  
 
 ## heading
 

@@ -1,6 +1,6 @@
 # template
 
-A template is the basic structure of a certain type of webpage, with all design elements in place and with _placeholders_ that indicate the place where real content will be inserted at runtime.
+A template is the basic structure of a certain type of webpage, with all design elements in place and with _placeholders_ that indicate where real content will be inserted at runtime.
 
 Placeholders are added to a template in the form of `{{% name_of_placeholder %}}`
 

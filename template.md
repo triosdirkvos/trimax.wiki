@@ -45,7 +45,7 @@ _example_
 
 ## heading
 
-The heading of a template contains template settings. For each setting, a new line is used. A setting is structured as follows: 
+The heading of a template contains template settings. For each setting, a new line is added. A setting is structured as follows: 
 
 - name of the parameter
 - a colon

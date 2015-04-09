@@ -11,3 +11,33 @@ One template can be used in several webpages on the website.
 _example_
 
 - a template for a post in een blog
+
+## structure of template
+
+A template is composed of two main parts:
+
+- **heading** with template settings
+- **content** in Markdown
+
+The heading and content are separated by three lines:
+
+- an empty line
+- a line with ===
+- an empty line
+
+_example_
+
+title: Blogging on an airplane
+date: 2015-04-09
+access: public
+comments: yes
+
+===
+
+start of content in Markdown ...
+
+## heading
+
+
+
+## content

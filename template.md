@@ -34,9 +34,12 @@ _example_
     
     ===
     
-    start of content in Markdown {{% title %}}
+    # blog of TRImax
 
-    {{% date %}}  
+    {{% title %}} | {{% date %}}  
+
+    ---
+
     {{% content %}}  
 
 ## heading

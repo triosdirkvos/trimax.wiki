@@ -53,8 +53,10 @@ The heading of a template contains template settings. For each setting, a new li
 
 _example_
 
-    title: blogging on an airplan
+    title: blogging on an airplane
 
 **IMPORTANT** do not type a space between the parameter and the colon
 
 ## content
+
+Content is written in plain text, following the rules of Markdown to format the text. 

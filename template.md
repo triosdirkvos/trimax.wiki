@@ -27,10 +27,10 @@ The heading and content are separated by three lines:
 
 _example_
 
-title: Blogging on an airplane
-date: 2015-04-09
-access: public
-comments: yes
+title: Blogging on an airplane  
+date: 2015-04-09  
+access: public  
+comments: yes  
 
 ===
 

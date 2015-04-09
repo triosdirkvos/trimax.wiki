@@ -10,7 +10,7 @@ One template can be used in several webpages on the website.
 
 _examples_
 
-- a template for a post in een blog
+- a template for a blog post
 - a template for a product page 
 
 ## structure of template

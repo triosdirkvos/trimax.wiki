@@ -57,6 +57,8 @@ _example_
 
 **IMPORTANT** do not type a space between the parameter and the colon
 
+Some settings are **required**, some are **optional**. The list with required setting is defined as a comma delimited list in `config.yml - section v`.
+
 ## content
 
 Content is written in plain text, following the rules of [Markdown](http://daringfireball.net/projects/markdown/syntax) to format the text. 

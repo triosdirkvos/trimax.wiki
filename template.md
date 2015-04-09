@@ -44,6 +44,16 @@ _example_
 
 ## heading
 
+The heading of a template contains template settings. For each setting, a new line is used. A setting has two parts: 
 
+- name of the parameter
+- a colon
+- the value for that parameter
+
+_example_
+
+    title: blogging on an airplan
+
+**IMPORTANT** do not type a space between the parameter and the colon
 
 ## content

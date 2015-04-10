@@ -26,10 +26,24 @@ The heading and content are separated by three lines:
 - a line with ===
 - an empty line
 
-_example_
+In the header of the template, all possible settings must be enumerated, with indication of `required` or `optional`. Abbreviations (1 or 0) are permitted:
 
+- required: 1
+- optional: 0
+
+_example of the header of a template _
+    title: 1
+    date: 1
+    template: 1
+    slug: 0
+    access: 0
+    comments: 0
+
+_example of the header and start of a contentpage _
     title: Blogging on an airplane  
     date: 2015-04-09  
+    template: blogpost
+    slug: 2015-04-09-blogging-on-an-airplane
     access: public  
     comments: yes  
     

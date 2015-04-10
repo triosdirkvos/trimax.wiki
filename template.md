@@ -17,14 +17,28 @@ _examples_
 
 A template is composed of two main parts:
 
-- **heading** with template settings
-- **content** in Markdown
+- **header** with template settings
+- **content** html that specifies how this page will look like (design)
 
-The heading and content are separated by three lines:
+The header and content are separated by three lines:
 
 - an empty line
 - a line with ===
 - an empty line
+
+## header of a template
+
+The header of a template contains template settings. For each setting, a new line is added. A setting is structured as follows: 
+
+- name of the parameter
+- a colon
+- the value for that parameter
+
+_example_
+
+    title: blogging on an airplane
+
+**IMPORTANT** do not type a space between the parameter and the colon
 
 In the header of the template, all possible settings must be listed, other settings are not permitted in a contentpage that uses this template; each setting has an indication of `required` (1) or `optional` (0). 
 
@@ -56,20 +70,6 @@ _example of the header and start of a contentpage_
 
     {{% content %}}  
 
-## heading
-
-The heading of a template contains template settings. For each setting, a new line is added. A setting is structured as follows: 
-
-- name of the parameter
-- a colon
-- the value for that parameter
-
-_example_
-
-    title: blogging on an airplane
-
-**IMPORTANT** do not type a space between the parameter and the colon
-
-## content
+## content of template
 
 Content is written in plain text, following the rules of [Markdown](http://daringfireball.net/projects/markdown/syntax) to format the text. 

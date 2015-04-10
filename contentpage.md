@@ -25,7 +25,7 @@ The header and content are separated by three lines:
 The header of a content page contains page settings. For each setting, a new line is added. A setting is structured as follows: 
 
 - name of the parameter
-- a colon
+- a colon and a space
 - the value for that parameter
 
 _example_

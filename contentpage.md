@@ -1,6 +1,6 @@
 # content page
 
-A contentpage contains the content and some settings in the header for a webpage. No design elements are allowed in a contentpage, only some formatting like bold, lists, titles.  Content is written in plain text, following the rules of [Markdown](http://daringfireball.net/projects/markdown/syntax) to format the text. 
+A content page contains the content and some settings in the header for a webpage. No design elements are allowed in a contentpage, only some formatting like bold, lists, titles.  Content is written in plain text, following the rules of [Markdown](http://daringfireball.net/projects/markdown/syntax) to format the text. 
 
 _examples_
 

@@ -31,7 +31,8 @@ In the header of the template, all possible settings must be listed, other setti
 - required: 1
 - optional: 0
 
-_example of the header of a template _
+_example of the header of a template_
+
     title: 1
     date: 1
     template: 1
@@ -39,7 +40,8 @@ _example of the header of a template _
     access: 0
     comments: 0
 
-_example of the header and start of a contentpage _
+_example of the header and start of a contentpage_
+
     title: Blogging on an airplane  
     date: 2015-04-09  
     template: blogpost

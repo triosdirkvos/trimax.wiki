@@ -26,7 +26,7 @@ The heading and content are separated by three lines:
 - a line with ===
 - an empty line
 
-In the header of the template, all possible settings must be enumerated, with indication of `required` or `optional`. Abbreviations (1 or 0) are permitted:
+In the header of the template, all possible settings must be listed, other settings are not permitted in a contentpage that uses this template; each setting has an indication of `required` or `optional`. Abbreviations (1 or 0) are permitted:
 
 - required: 1
 - optional: 0

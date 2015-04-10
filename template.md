@@ -70,12 +70,6 @@ _example_
 
 **IMPORTANT** do not type a space between the parameter and the colon
 
-Some settings are **required**, some are **optional**. The list with required settings can be specific for a certain website and is defined as a comma delimited list in `config.yml - section v - template-required-params`.
-
-_example_
-
-    template-required-params: title,date,access
-
 ## content
 
 Content is written in plain text, following the rules of [Markdown](http://daringfireball.net/projects/markdown/syntax) to format the text. 

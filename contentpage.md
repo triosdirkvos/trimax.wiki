@@ -47,7 +47,7 @@ _example of the header and start of a content page_
     
     ===
     
-    === content ===  
+    ===: content :===  
     Today at an altitude of 10000 feet, this blog started, between the airports of Brussels and Malaga ...
 
 ## content of a content page
@@ -56,7 +56,7 @@ The content of a content page is divided into **content blocks**.
 
 A content block is an piece of information that will be displayed on the website in a rectangular area that is defined in the template. The number of content blocks on a content page is unlimited.
 
-A content block title is added at the top a content block on a separate line in the form of `=== name_of_placeholder ===`. Before and after a content block an empty line is added. 
+A content block title is added at the top a content block on a separate line in the form of `===: name_of_placeholder :===`. Before and after a content block an empty line is added. 
 
 A content block title looks like:
 
@@ -64,4 +64,4 @@ A content block title looks like:
 - the title
 - ending with a space and three equal signs
 
-Every content page has at least one content block with title `=== content ===` (if this is the only content block, then this title may be omitted). 
+Every content page has at least one content block with title `===: content :===` (if this is the only content block, then this title may be omitted). 

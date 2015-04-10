@@ -34,7 +34,7 @@ _example_
 
 **IMPORTANT** do not type a space between the parameter and the colon
 
-Only those parameters listed in the header of the template, are permitted in the content page. All parameters in the header of the template with a value of 1 must be present in the header of content page; the optional parameters may be used of may be omitted. 
+Only those parameters listed in the header of the template, are permitted in the content page. All parameters in the header of the template with a value of 1 must be present in the header of content page; the optional parameters may be used or may be omitted. 
 
 _example of the header and start of a content page_
 

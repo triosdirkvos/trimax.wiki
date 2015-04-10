@@ -47,8 +47,6 @@ _example of the header and start of a content page_
     
     ===
     
-    # blog of TRImax
-
     {{% content %}}  
     Today at an altitude of 10000 feet, this blog started, between the airports of Brussels and Malaga ...
 
